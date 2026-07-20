@@ -55,9 +55,6 @@ shopify theme push \
 shopify theme pull \
 --store bourgee-international-demo.myshopify.com
 
-
-
-
 # Login
 shopify auth login
 
@@ -84,3 +81,14 @@ shopify cache clear
 
 # Validate theme
 shopify theme check
+
+#Final Command
+
+npm install -g @shopify/cli @shopify/theme
+1.shopify auth login
+mkdir theme-folder-name 
+cd theme-folder-name
+2.shopify theme pull --store bourgee-international-demo.myshopify.com
+3.shopify theme dev
+run shopify theme in local : http://127.0.0.1:9292/
+4.shopify theme push
